@@ -2,7 +2,7 @@
 
 The public privacy policy for Kipro Tracking by Saferoad Company.
 
-**Live website:** https://jimy40.github.io/kipro-privacy-policy/
+**Live website:** https://mgamalsr.github.io/kipro-privacy-policy/
 
 ## Update the policy
 
